@@ -8,7 +8,7 @@ install uv first:
 
 then install and run:
 
-`uv tool install git+ssh://git@github.com/tollefj/frakobla-agent.git`
+`uv tool install https://github.com/tollefj/frakobla-agent.git`
 
 The first run asks for your llama-server URL (e.g. `http://192.168.0.10:8080`) and stores it in global settings under `~.config/`.
 
